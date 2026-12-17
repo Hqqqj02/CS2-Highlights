@@ -1,20 +1,19 @@
 ![集锦生成 · CS2 Highlights｜把 5E 录像剪成双视角集锦](assets/cover.png)
 
 <p align="center">
-  <a href="https://github.com/Hqqqj02/CS2-Highlights/releases/latest/download/CS2-Highlights-Windows-x64.zip"><img src="assets/download.png" alt="下载 Windows 64 位便携版 ZIP" width="248"></a>
-  &nbsp;
-  <a href="https://github.com/Hqqqj02/CS2-Highlights/releases/download/v2026.12.17/CS2-Highlights-Nuke-4Kills-1080p60.mp4"><img src="assets/sample.png" alt="下载 26 秒 Nuke 四杀有声样片 MP4" width="224"></a>
+  <a href="https://github.com/Hqqqj02/CS2-Highlights/releases/latest/download/CS2-Highlights-Windows-x64.zip"><img src="assets/download.png" alt="下载 Windows 64 位便携版 ZIP" width="256"></a>
+  <a href="https://github.com/Hqqqj02/CS2-Highlights/releases/download/v2026.12.17/CS2-Highlights-Nuke-4Kills-1080p60.mp4"><img src="assets/sample.png" alt="下载 26 秒 Nuke 四杀有声样片 MP4" width="256"></a>
 </p>
 
 <p align="center">
   <a href="#快速开始">快速开始</a>　·　<a href="./使用说明.md">使用说明</a>　·　<a href="https://github.com/Hqqqj02/CS2-Highlights/releases/latest">版本与文件校验</a>
 </p>
 
-**集锦生成** 能从 5E 的 CS2 录像里找出你的每次击杀。选好想留的镜头，就能导出带游戏原声的 **1080p 60 fps MP4**。想知道对手当时看见了什么？打开「附加敌方第一视角」，每段高光后就会接上对手的回放。
+**集锦生成** 从 5E 的 CS2 录像中自动找到击杀，按你的选择剪成带游戏原声的 **1080p 60 fps MP4**。想知道对手当时看见了什么？打开「附加敌方第一视角」，每段高光后就会接上对手的回放。
 
 ## Nuke 四杀实录
 
-第 6 回合，先用 MP9 拿下第一人，再用 AK-47 完成三次击杀。下面是最后一组镜头，先看自己的 4 秒，再看对手的 2.5 秒。
+第 6 回合，MP9 收掉一人，换 AK-47 再拿三杀。最后一组镜头里，主视角 4 秒，对手视角 2.5 秒。
 
 [![Nuke 四杀的最后一组镜头，主视角击杀后切到对手的第一视角](assets/nuke-replay.webp)](https://github.com/Hqqqj02/CS2-Highlights/releases/download/v2026.12.17/CS2-Highlights-Nuke-4Kills-1080p60.mp4)
 
